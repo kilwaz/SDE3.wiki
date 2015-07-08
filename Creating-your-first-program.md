@@ -1,3 +1,5 @@
+[Creating a new program](#creating-a-new-program)
+
 ## First Time Loading SDE
 
 ![Initial starting SDE screen](https://i.imgur.com/r9VK2LS.png?1)
@@ -24,14 +26,27 @@ Double left click the program name you want to rename and enter in the new name,
 
 Make sure the program you want to edit is selected and then right click within the area of the Flow tab.
 
-![Finished renaming the program](https://i.imgur.com/hjysJnn.png?1)
+![Right click flow for create node menu](https://i.imgur.com/07ljQSy.png?1)
 
-### Setting the start node
+The new node appears within the flow.
 
-### Running the program
+![New node created](https://i.imgur.com/8MmTLSj.png?1)
+
+Left click on the 'New LoginNode' rectangle within the flow tab to open up the editor for this node.
+
+![Clicking the new node](https://i.imgur.com/rmZJp0i.png?1)
+
+Some default code is created when you create the LogicNode.
 
     public void function() {
         log.info("Sample code");
     }
+
+
+### Setting the start node
+
+
+
+### Running the program
 
         
